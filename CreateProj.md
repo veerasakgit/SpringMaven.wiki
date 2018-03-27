@@ -9,4 +9,4 @@
   * At popup **Clone a repository**, type `Repository URL` = _`https://github.com/[yourGitHubAccount]/SpringMaven.git`_ and `Local path` = `D:\OxygenWS\SpringMaven` click **Clone**
   * At `D:\OxygenWS\SpringMaven` folder, cut `.git` and past at desktop
 * Eclipse
- * Create new Project with 
+  * Create new Project with 
