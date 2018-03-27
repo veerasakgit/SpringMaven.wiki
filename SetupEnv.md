@@ -4,7 +4,7 @@
 * GitHub account
 * JDK 1.9 Installed
 * Tomcat 9.0 Installed
-* MySQL Server 5.7
+* MySQL Server 5.7 Installed
 * Eclipse Oxygen Installed
   * Lombok for Eclipse (optional)
   * JDComplier for Eclipse (optional)
