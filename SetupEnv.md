@@ -1,6 +1,7 @@
 # Setup Environment
 ## Basic Require
 * Window 7 Home Premium
+* Github account
 * JDK 1.9 Installed
 * Tomcat 9.0 Installed
 * MySQL Server 5.7
