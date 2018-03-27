@@ -1,13 +1,16 @@
 # Setup Environment
 ## Basic Require
-* Window 7 Home Premium
-* Github account
+* Window 7 Home Premium 64bit
+* GitHub account
 * JDK 1.9 Installed
 * Tomcat 9.0 Installed
 * MySQL Server 5.7
 * Eclipse Oxygen Installed
   * Lombok for Eclipse (optional)
   * JDComplier for Eclipse (optional)
+
+## GitHup Desktop
+* Download [GitHub Destop](https://desktop.github.com/) and install.
 
 ## Setup Maven
 * Download .zip for [apache-maven-3.5.3](https://maven.apache.org/docs/3.5.3/release-notes.html)
